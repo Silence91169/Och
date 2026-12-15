@@ -1,9 +1,13 @@
 # 🎨 Och — Modern Animated Landing Page
 
+[![CI](https://github.com/Silence91169/Och/actions/workflows/ci.yml/badge.svg)](https://github.com/Silence91169/Och/actions/workflows/ci.yml)
+
 Status: Live | Responsive | Animated  
 Frontend: React | Vite | Tailwind CSS  
-Animations: Framer Motion (optional)  
+Animations: Framer Motion, Locomotive Scroll  
 Deployment: Vercel
+
+> **Credit:** this is a learning recreation of the [Ochi](https://ochi.design/) agency website, built to practise scroll and motion techniques. The original design, copy and images belong to Ochi.
 
 Och is a modern, animated landing page / portfolio-style website focused on
 clean UI, smooth motion, and performance. It uses a component-based React
@@ -21,28 +25,23 @@ Web: https://och91169.vercel.app/
 
 ```text
 och/
-├─ public/                     # Static assets
-│
+├─ public/
 ├─ src/
-│  ├─ assets/                  # Images, icons, fonts
-│  │
-│  ├─ components/              # Reusable UI components
-│  │  ├─ Navbar.jsx
-│  │  ├─ Hero.jsx
+│  ├─ components/
+│  │  ├─ Navbar.jsx        # Hide-on-scroll navigation
+│  │  ├─ LandingPage.jsx   # Masked headline reveal (Framer Motion)
+│  │  ├─ Marquee.jsx       # Infinite scrolling text band
 │  │  ├─ About.jsx
-│  │  ├─ Projects.jsx
-│  │  ├─ Footer.jsx
-│  │  └─ Button.jsx
-│  │
-│  ├─ styles/                  # Global & custom styles
-│  │
-│  ├─ App.jsx                  # Root component
-│  ├─ main.jsx                 # React entry point
-│  └─ index.css                # Tailwind CSS imports
-│
-├─ package.json                # Dependencies & scripts
-├─ vite.config.js              # Vite configuration
-└─ README.md                   # Project documentation
+│  │  ├─ Eyes.jsx          # Pupils that follow the cursor
+│  │  ├─ Featured.jsx      # Hover-reveal project cards
+│  │  ├─ Cards.jsx
+│  │  ├─ Ready.jsx
+│  │  └─ Footer.jsx
+│  ├─ App.jsx              # Page composition + Locomotive Scroll
+│  ├─ main.jsx
+│  └─ index.css            # Tailwind layers
+├─ package.json
+└─ vite.config.js
 ```
 
 ---------------------------------------------------------------------
@@ -55,7 +54,7 @@ Languages & Frameworks
 - Styling: Tailwind CSS
 
 Libraries & Tools
-- Animations: Framer Motion (optional)
+- Animations: Framer Motion, Locomotive Scroll
 - Smooth Scrolling: Locomotive Scroll / Lenis (optional)
 - Icons: Lucide / React Icons
 - Deployment: Vercel

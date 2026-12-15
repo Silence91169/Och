@@ -25,7 +25,7 @@
 // }
 
 // export default Navbar
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 function Navbar() {
     const [prevScrollPos, setPrevScrollPos] = useState(window.pageYOffset);
