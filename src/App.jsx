@@ -1,4 +1,3 @@
-import React from 'react'; 
 import Navbar from './components/Navbar';
 import LandingPage from './components/LandingPage';
 import Marquee from './components/Marquee'; 
@@ -13,7 +12,8 @@ import LocomotiveScroll from 'locomotive-scroll';
 
 function App() {
 
-  const locomotiveScroll = new LocomotiveScroll();
+  // Smooth scrolling is a side effect of constructing the instance.
+  new LocomotiveScroll();
 
   return (
     <div className='w-full m-h-screen bg-[#F1F1F1] text-white'>
